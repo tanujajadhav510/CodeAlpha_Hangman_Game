@@ -1,0 +1,10 @@
+python: 🐍 A powerful language that teaches you to think simply but code powerfully.
+random: 🎲 Life is random, but sometimes randomness makes it exciting.
+string: 🧵 Words are just strings tied together with meaning.
+while: ⏳ Success takes time, just keep going while you still can.
+love: ❤️ Love is not just a feeling, it's the reason we endure.
+vibe: ✨ Your vibe attracts your tribe.
+coder: 💻 A coder turns coffee into code and logic into reality.
+long distance: 🌍 Distance means so little when someone means so much.
+loop: 🔄 Life is a loop; what you give often comes back.
+missing: 💔 Missing someone is your heart’s way of reminding you what matters.
